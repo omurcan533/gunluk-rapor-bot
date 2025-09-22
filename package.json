@@ -1,0 +1,25 @@
+{
+  "name": "gunluk-rapor-bot",
+  "version": "1.0.0",
+  "description": "Telegram ve mail üzerinden günlük hava durumu ve yapılacaklar listesi gönderen bot",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "otomasyon",
+    "günlük-rapor"
+  ],
+  "author": "Smulss",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "node-fetch": "^3.0.0",
+    "nodemailer": "^6.9.0",
+    "node-schedule": "^2.1.1"
+  }
+}
